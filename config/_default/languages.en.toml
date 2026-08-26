@@ -1,6 +1,6 @@
-languageCode = "en"
-languageName = "English"
-languageDirection = "ltr"
+locale = "en"
+label = "English"
+direction = "ltr"
 weight = 1
 
 title = "Dan's Den"
@@ -8,7 +8,7 @@ title = "Dan's Den"
 [params]
 dateFormat = "2 January 2006"
 
-mainSections = ["section1", "section2"]
+mainSections = ["posts"]
 description = "thoughts from my dog and i, you decide who's who"
 
 [params.author]
